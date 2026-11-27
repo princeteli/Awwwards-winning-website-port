@@ -4,6 +4,7 @@ import HomePage from "./pages/HomePage";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/all";
 import MessagePage from "./pages/MessagePage";
+import FlavorPage from "./pages/FlavorPage";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -13,8 +14,8 @@ const App = () => {
       <Navbar />
       <HomePage />
       <MessagePage />
-      
-      <div className="h-screen bg-yellow-5000"> </div>
+      <FlavorPage />
+
     </main>
   );
 };

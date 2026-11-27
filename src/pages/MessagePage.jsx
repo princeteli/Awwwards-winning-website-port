@@ -44,7 +44,6 @@ const MessagePage = () => {
       scrollTrigger: {
         trigger: ".msg-text-scroll",
         start: "top 50%",
-        scrub: true,
       },
     });
 
@@ -58,7 +57,6 @@ const MessagePage = () => {
       scrollTrigger: {
         trigger: ".message-content p",
         start: "top center",
-        scrub: true,
       },
     });
 
