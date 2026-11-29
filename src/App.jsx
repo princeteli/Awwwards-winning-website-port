@@ -5,6 +5,7 @@ import { ScrollTrigger, ScrollSmoother } from "gsap/all";
 import MessagePage from "./pages/MessagePage";
 import FlavorPage from "./pages/FlavorPage";
 import { useGSAP } from "@gsap/react";
+import NutritionPage from "./pages/NutritionPage";
 
 gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
 
@@ -24,6 +25,7 @@ const App = () => {
           <HomePage />
           <MessagePage />
           <FlavorPage />
+          <NutritionPage/>
         </div>
       </div>
     </main>
