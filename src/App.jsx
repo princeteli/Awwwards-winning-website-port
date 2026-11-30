@@ -8,6 +8,7 @@ import { useGSAP } from "@gsap/react";
 import NutritionPage from "./pages/NutritionPage";
 import BenefitPage from "./pages/BenefitPage";
 import ReviewPage from "./pages/ReviewPage";
+import FooterSection from "./section/FooterSection";
 
 gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
 
@@ -31,6 +32,7 @@ const App = () => {
             <BenefitPage />
             <ReviewPage />
           </div>
+          <FooterSection/>
         </div>
       </div>
     </main>
