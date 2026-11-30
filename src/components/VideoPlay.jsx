@@ -15,7 +15,6 @@ const VideoPlay = () => {
           start: "-15% top",
           end: "200% top",
           scrub: 1.5,
-          markers: true,
           pin: true,
         },
       });
@@ -28,7 +27,7 @@ const VideoPlay = () => {
   });
 
   return (
-    <section className="vd-pin-section">
+    <section className="vd-pin-section ">
       <div
         style={{
           clipPath: isMobile

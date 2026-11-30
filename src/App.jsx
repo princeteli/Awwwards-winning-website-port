@@ -7,11 +7,11 @@ import FlavorPage from "./pages/FlavorPage";
 import { useGSAP } from "@gsap/react";
 import NutritionPage from "./pages/NutritionPage";
 import BenefitPage from "./pages/BenefitPage";
+import ReviewPage from "./pages/ReviewPage";
 
 gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
 
 const App = () => {
-  
   useGSAP(() => {
     ScrollSmoother.create({
       smooth: 3,
@@ -26,8 +26,11 @@ const App = () => {
           <HomePage />
           <MessagePage />
           <FlavorPage />
-          <NutritionPage/>
-          <BenefitPage/>
+          <NutritionPage />
+          <div>
+            <BenefitPage />
+            <ReviewPage />
+          </div>
         </div>
       </div>
     </main>

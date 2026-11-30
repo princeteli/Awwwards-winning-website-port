@@ -91,7 +91,7 @@ const BenefitPage = () => {
         </div>
       </div>
 
-      <div className="relative overlay-box">
+      <div className="relative overlay-box ">
         <VideoPlay/>
       </div>
     </section>
