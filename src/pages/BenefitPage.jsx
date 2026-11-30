@@ -2,8 +2,10 @@ import React from "react";
 import ClipPathTitle from "../components/ClipPathTitle";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
+import VideoPlay from "../components/VideoPlay";
 
 const BenefitPage = () => {
+  
   useGSAP(() => {
     const revealTl = gsap.timeline({
       delay: 1,
@@ -12,7 +14,6 @@ const BenefitPage = () => {
         start: "top 60%",
         end: "top top",
         scrub: true,
-        markers: true,
       },
     });
 
@@ -21,24 +22,24 @@ const BenefitPage = () => {
         duration: 1,
         opacity: 1,
         clipPath: "polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%)",
-        ease:"circ.out"
+        ease: "circ.out",
       })
       .to(".benefit-section .second-title", {
         duration: 1,
         opacity: 1,
         clipPath: "polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%)",
-          ease:"circ.out"
+        ease: "circ.out",
       })
       .to(".benefit-section .third-title", {
         duration: 1,
         opacity: 1,
         clipPath: "polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%)",
-          ease:"circ.out"
+        ease: "circ.out",
       })
       .to(".benefit-section .fourth-title", {
         duration: 1,
         opacity: 1,
-          ease:"circ.out",
+        ease: "circ.out",
         clipPath: "polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%)",
       });
   });
@@ -88,6 +89,10 @@ const BenefitPage = () => {
             <p>And much more ...</p>
           </div>
         </div>
+      </div>
+
+      <div className="relative overlay-box">
+        <VideoPlay/>
       </div>
     </section>
   );
